@@ -1,0 +1,20 @@
+# SwiftPM & Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdata/
+
+# Build & App artifacts
+dist/
+build/
+*.app/
+*.app.zip
+*.dmg
+
+# macOS metadata
+.DS_Store
+._*
+*.swp
+*~

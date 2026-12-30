@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "consistentSuffixMappings": [
+    {
+      "requestedSuffix": "-high",
+      "responseSuffix": "-n"
+    }
+  ],
+  "enumMap": {
+    "1417": { "family": "Gemini 4 Argon", "effort": "High", "defaultEndpoint": "gemini-4-argon-high" },
+    "1318": { "family": "Gemini 3.8 Flash", "effort": "High", "defaultEndpoint": "gemini-3.8-flash-high" },
+    "1319": { "family": "Gemini 3.8 Flash", "effort": "Medium", "defaultEndpoint": "gemini-3.8-flash-medium" },
+    "1320": { "family": "Gemini 3.8 Flash", "effort": "Low", "defaultEndpoint": "gemini-3.8-flash-low" },
+    "1322": { "family": "Gemini 3.8 Flash", "effort": "Tiered", "defaultEndpoint": "gemini-3.8-flash-tiered" },
+    "1298": { "family": "Gemini 3.7 Flash", "effort": "High", "defaultEndpoint": "gemini-3.7-flash-high" },
+    "1299": { "family": "Gemini 3.7 Flash", "effort": "Medium", "defaultEndpoint": "gemini-3.7-flash-medium" },
+    "1300": { "family": "Gemini 3.7 Flash", "effort": "Low", "defaultEndpoint": "gemini-3.7-flash-low" },
+    "1071": { "family": "Gemini 3.6 Flash", "effort": "High", "defaultEndpoint": "gemini-3.6-flash-high" },
+    "1072": { "family": "Gemini 3.6 Flash", "effort": "Medium", "defaultEndpoint": "gemini-3.6-flash-medium" },
+    "1073": { "family": "Gemini 3.6 Flash", "effort": "Low", "defaultEndpoint": "gemini-3.6-flash-low" },
+    "1196": { "family": "Gemini 3.6 Flash", "effort": "Tiered", "defaultEndpoint": "gemini-3.6-flash-tiered" },
+    "1264": { "family": "Gemini 3.6 Flash", "effort": "High", "defaultEndpoint": "gemini-3.6-flash-high" },
+    "1265": { "family": "Gemini 3.6 Flash", "effort": "Medium", "defaultEndpoint": "gemini-3.6-flash-medium" },
+    "1266": { "family": "Gemini 3.6 Flash", "effort": "Low", "defaultEndpoint": "gemini-3.6-flash-low" },
+    "1084": { "family": "Gemini 3.5 Flash", "effort": "High", "defaultEndpoint": "gemini-3.5-flash-high" },
+    "1020": { "family": "Gemini 3.5 Flash", "effort": "Medium", "defaultEndpoint": "gemini-3.5-flash-medium" },
+    "1187": { "family": "Gemini 3.5 Flash", "effort": "Low", "defaultEndpoint": "gemini-3.5-flash-low" },
+    "1016": { "family": "Gemini 3.1 Pro", "effort": "High", "defaultEndpoint": "gemini-3.1-pro-high" },
+    "1036": { "family": "Gemini 3.1 Pro", "effort": "Low", "defaultEndpoint": "gemini-3.1-pro-low" },
+    "1050": { "family": "Gemini 3.1 Flash Lite", "effort": "Tiered", "defaultEndpoint": "gemini-3.1-flash-lite" },
+    "1018": { "family": "Gemini 3 Flash", "effort": "Default", "defaultEndpoint": "gemini-3-flash" },
+    "1026": { "family": "Claude Opus 4.6", "effort": "Thinking", "defaultEndpoint": "claude-opus-4-6-thinking" },
+    "1035": { "family": "Claude Sonnet 4.6", "effort": "Thinking", "defaultEndpoint": "claude-sonnet-4-6" },
+    "1400": { "family": "Claude Opus 5.5", "effort": "Low", "defaultEndpoint": "claude-opus-5-5-low" },
+    "1401": { "family": "Claude Opus 5.5", "effort": "Medium", "defaultEndpoint": "claude-opus-5-5-medium" },
+    "1402": { "family": "Claude Opus 5.5", "effort": "High", "defaultEndpoint": "claude-opus-5-5-high" },
+    "1403": { "family": "Claude Sonnet 5.5", "effort": "Low", "defaultEndpoint": "claude-sonnet-5-5-low" },
+    "1404": { "family": "Claude Sonnet 5.5", "effort": "Medium", "defaultEndpoint": "claude-sonnet-5-5-medium" },
+    "1405": { "family": "Claude Sonnet 5.5", "effort": "High", "defaultEndpoint": "claude-sonnet-5-5-high" },
+    "281":  { "family": "Claude 4 Sonnet", "effort": "Standard", "defaultEndpoint": "claude-4-sonnet" },
+    "282":  { "family": "Claude 4 Sonnet", "effort": "Thinking", "defaultEndpoint": "claude-4-sonnet-thinking" },
+    "290":  { "family": "Claude 4 Opus", "effort": "Standard", "defaultEndpoint": "claude-4-opus" },
+    "291":  { "family": "Claude 4 Opus", "effort": "Thinking", "defaultEndpoint": "claude-4-opus-thinking" },
+    "333":  { "family": "Claude 4.5 Sonnet", "effort": "Standard", "defaultEndpoint": "claude-4-5-sonnet" },
+    "334":  { "family": "Claude 4.5 Sonnet", "effort": "Thinking", "defaultEndpoint": "claude-4-5-sonnet-thinking" },
+    "340":  { "family": "Claude 4.5 Haiku", "effort": "Standard", "defaultEndpoint": "claude-4-5-haiku" },
+    "341":  { "family": "Claude 4.5 Haiku", "effort": "Thinking", "defaultEndpoint": "claude-4-5-haiku-thinking" }
+  },
+  "keywordRules": [
+    { "contains": "claude-opus-4-6", "label": "Claude Opus 4.6 (Thinking)", "defaultEffort": "Thinking" },
+    { "contains": "claude-sonnet-4-6", "label": "Claude Sonnet 4.6 (Thinking)", "defaultEffort": "Thinking" },
+    { "contains": "gemini-3.8-flash-tiered", "label": "Gemini 3.8 Flash (Tiered)", "defaultEffort": "Tiered" },
+    { "contains": "gemini-3.8-flash", "label": "Gemini 3.8 Flash", "defaultEffort": "High" },
+    { "contains": "gemini-3.7-flash", "label": "Gemini 3.7 Flash", "defaultEffort": "Medium" },
+    { "contains": "gpt-oss-120b", "label": "GPT-OSS 120B (Medium)", "defaultEffort": "Medium" }
+  ]
+}
